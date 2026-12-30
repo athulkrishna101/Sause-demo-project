@@ -1,0 +1,23 @@
+{
+  "name": "sauce-demo-shopify-playwright",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Playwright + TypeScript Page Object Model project for https://sauce-demo.myshopify.com/",
+  "private": true,
+  "scripts": {
+    "clean:report": "rimraf html-report",
+    "pretest": "npm run clean:report",
+    "test": "playwright test",
+    "test:headed": "npm run clean:report && playwright test --headed",
+    "test:login": "npm run clean:report && playwright test tests/login.spec.ts",
+    "test:catalog": "npm run clean:report && playwright test tests/catalog.spec.ts",
+    "test:wishlist": "npm run clean:report && playwright test tests/wishlist.spec.ts",
+    "test:cart": "npm run clean:report && playwright test tests/cart.spec.ts",
+    "report": "playwright show-report html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.10.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.2"
+  }
+}

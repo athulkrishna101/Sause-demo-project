@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Playwright outputs
+html-report/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
